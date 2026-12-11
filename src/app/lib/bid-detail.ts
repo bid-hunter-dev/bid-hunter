@@ -42,6 +42,8 @@ export function bidDetailReturn(value: unknown) {
           href: "/bids" + url.search,
           label: url.searchParams.get("view") === "promising" ? "AI 유망 사업" : "공고 목록",
         };
+      case "/calendar":
+        return { href: "/calendar", label: "입찰 캘린더" };
       default:
         return fallback;
     }
