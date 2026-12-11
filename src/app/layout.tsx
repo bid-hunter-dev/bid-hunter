@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     google: process.env.GOOGLE_SITE_VERIFICATION ?? "VP2051o0y2B5flqvI148LZilzAYlHd_lAAsnBsdVSdo",
   },
   other: {
-    "naver-site-verification": process.env.NAVER_SITE_VERIFICATION ?? "",
+    "naver-site-verification": process.env.NAVER_SITE_VERIFICATION ?? "43970ebd5e062abdafccc881d40c0bbe1b499cb3",
   },
 };
 
