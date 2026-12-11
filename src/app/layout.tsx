@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   verification: {
-    google: process.env.GOOGLE_SITE_VERIFICATION ?? undefined,
+    google: process.env.GOOGLE_SITE_VERIFICATION ?? "VP2051o0y2B5flqvI148LZilzAYlHd_lAAsnBsdVSdo",
   },
   other: {
     "naver-site-verification": process.env.NAVER_SITE_VERIFICATION ?? "",
