@@ -23,7 +23,7 @@ function generateCompetitorAnalysis(score: number | null, difficulty: string | n
   if (difficulty === "높음") competitors = Math.max(3, Math.round(8 - score / 20));
   else if (difficulty === "보통") competitors = Math.round(12 - score / 15);
   else competitors = Math.round(20 - score / 10);
-  const avgBidRate = 85 + Math.random() * 10;
+  const avgBidRate = 85 + ((score ?? 50) % 10);
   return {
     estimatedCompetitors: Math.max(2, competitors),
     avgBidRate: avgBidRate.toFixed(1),
