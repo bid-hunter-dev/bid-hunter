@@ -11,6 +11,7 @@ import { SaveBidButton } from "../../saved/saved-bids";
 import { AppSidebar } from "../../components/app-sidebar";
 import { AppFooter } from "../../components/app-footer";
 import { ShareButton } from "./share-button";
+import { BidPrediction } from "./bid-prediction";
 
 export const instant = false;
 
@@ -119,6 +120,11 @@ export default async function BidDetailPage({
                 recommendation={bid.recommendation_reason}
                 risks={bid.risk_factors}
                 qualifications={bid.required_qualifications}
+              />
+              <BidPrediction
+                opportunityScore={bid.opportunity_score}
+                entryDifficulty={bid.entry_difficulty}
+                estimatedPrice={bid.estimated_price}
               />
             </>
           ) : (

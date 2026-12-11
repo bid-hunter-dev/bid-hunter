@@ -10,6 +10,7 @@ const navItems = [
   { label: "AI 유망 사업", href: "/bids?view=promising", match: "/bids?view=promising" },
   { label: "업종별 분석", href: "/industries", match: "/industries" },
   { label: "통계", href: "/stats", match: "/stats" },
+  { label: "입찰 캘린더", href: "/calendar", match: "/calendar" },
   { label: "관심 공고", href: "/saved", match: "/saved" },
   { label: "관심 키워드", href: "/alerts", match: "/alerts" },
   { label: "구독 관리", href: "/subscription", match: "/subscription" },
