@@ -11,6 +11,7 @@ const navItems = [
   { label: "업종별 분석", href: "/industries", match: "/industries" },
   { label: "통계", href: "/stats", match: "/stats" },
   { label: "입찰 캘린더", href: "/calendar", match: "/calendar" },
+  { label: "사정율 계산기", href: "/tools/estimation-rate", match: "/tools" },
   { label: "관심 공고", href: "/saved", match: "/saved" },
   { label: "관심 키워드", href: "/alerts", match: "/alerts" },
   { label: "구독 관리", href: "/subscription", match: "/subscription" },

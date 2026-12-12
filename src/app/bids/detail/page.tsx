@@ -12,6 +12,7 @@ import { AppSidebar } from "../../components/app-sidebar";
 import { AppFooter } from "../../components/app-footer";
 import { ShareButton } from "./share-button";
 import { BidPrediction } from "./bid-prediction";
+import { EstimationRateCalculator } from "../../tools/estimation-rate/calculator";
 
 export const instant = false;
 
@@ -125,6 +126,10 @@ export default async function BidDetailPage({
                 opportunityScore={bid.opportunity_score}
                 entryDifficulty={bid.entry_difficulty}
                 estimatedPrice={bid.estimated_price}
+              />
+              <EstimationRateCalculator
+                initialEstimatedPrice={bid.estimated_price == null ? null : Number(bid.estimated_price)}
+                compact
               />
             </>
           ) : (
